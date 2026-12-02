@@ -34,6 +34,7 @@ shortest path, max flow, min cut), and the basics of NP Completeness Theory from
 - [Directory Structure](#directory-structure)
 - [Personnel](#personnel)
 - [Prerequisites](#prerequisites)
+- [Materials](#materials)
 - [Topics](#topics)
 - [Grading Weights](#grading-weights)
 - [Letter Grade Breakdown](#letter-grade-breakdown)
@@ -69,10 +70,11 @@ TA: Zaki Sukma (zis35724@uga.edu)
 ## Prerequisites
 * CSCI 2720 (Data Structures) or CSCI 2725 (Data Structures for Data Science)
 * CSCI 2670 (Theory of Computation)
-* Materials:
-    * Pen
-    * Paper
-    * Laptops
+
+[![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/cut.png)](#materials)
+
+## Materials
+* Introduction to Algorithms by Cormen, Leiserson, Rivest, and Stein, 4th edition
 
  [![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/cut.png)](#topics)
 
