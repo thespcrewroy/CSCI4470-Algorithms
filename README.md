@@ -31,7 +31,6 @@ shortest path, max flow, min cut), and the basics of NP Completeness Theory from
 
 ## Table of Contents
 
-- [Directory Structure](#directory-structure)
 - [Personnel](#personnel)
 - [Prerequisites](#prerequisites)
 - [Materials](#materials)
@@ -43,20 +42,6 @@ shortest path, max flow, min cut), and the basics of NP Completeness Theory from
 - [Extenuating Circumstances](#extenuating-circumstances)
 - [Attendance](#attendance)
 </details>
-
-[![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/cut.png)](#directory-structure)
-
-## Directory Structure
-```
-.
-├── Leetcode
-├── Notes
-│   ├── 14-DynamicProgramming
-│   ├── 15-GreedyAlgorithms
-│   └── assets
-├── README.md
-└── roadmap.png
-```
 
 [![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/cut.png)](#personnel)
 
@@ -74,7 +59,7 @@ TA: Zaki Sukma (zis35724@uga.edu)
 [![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/cut.png)](#materials)
 
 ## Materials
-* Introduction to Algorithms by Cormen, Leiserson, Rivest, and Stein, 4th edition
+Introduction to Algorithms by Cormen, Leiserson, Rivest, and Stein, 4th edition
 
  [![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/cut.png)](#topics)
 
